@@ -1,8 +1,8 @@
 class AddSrtNextToVideos < Formula
   desc "Generate .srt subtitle files next to video files using local MLX Whisper"
   homepage "https://github.com/yuyangchee98/add-srt-next-to-videos"
-  url "https://files.pythonhosted.org/packages/b3/6f/096d9fa48728ccd7ca3589fe31c36b16a20de4659e47fba7b2a0c50d8563/add_srt_next_to_videos-0.1.0.tar.gz"
-  sha256 "287fad031d801a5bc7307c0b2674be431c0ef729e4fbd6b7c4040a1bdca7cc6e"
+  url "https://files.pythonhosted.org/packages/d2/9c/d315bc586ecdf65dc2c39bc1232470820d5484207bfd1872fe6e9d207c42/add_srt_next_to_videos-0.1.1.tar.gz"
+  sha256 "9851f69a04ac51c1a647326b24e786a104e7a84b3375a3c739a8374fa875c33d"
   license "MIT"
 
   depends_on "pipx"
